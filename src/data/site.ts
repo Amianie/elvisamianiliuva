@@ -11,7 +11,7 @@ export const site = {
   email: "amianielvis8@gmail.com",
   phone: "+254113198044",
   // Domain where the site will be hosted (used for SEO / social previews)
-  url: "https://your-domain.com",
+  url: "https://elvisamianiliuva.vercel.app/",
   // Brand logo (also used as the favicon via src/app/icon.png).
   // Leave as null to show your initials instead.
   logo: "/logo.png" as string | null,
